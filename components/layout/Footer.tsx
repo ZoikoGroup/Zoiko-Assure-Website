@@ -353,7 +353,7 @@ const resourcesItems: FooterItem[] = [
   },
   {
     label: "Explore Resources →",
-    href: "/resources",
+    href: "/explore-resources",
   },
 ];
 
@@ -430,7 +430,7 @@ const supportItems: FooterItem[] = [
   },
   {
     label: "Contact Support",
-    href: "/support/contact",
+    href: "/contact-support",
   },
   {
     label: "Accessibility Support",
@@ -438,7 +438,7 @@ const supportItems: FooterItem[] = [
   },
   {
     label: "Security Contact",
-    href: "/support/security",
+    href: "/security-contact",
   },
   {
     label: "Customer Portal",
