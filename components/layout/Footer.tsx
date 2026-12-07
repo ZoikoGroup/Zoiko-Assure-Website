@@ -259,7 +259,7 @@ const frameworkItems: FooterItem[] = [
 const trustCenterItems: FooterItem[] = [
   {
     label: "Trust Center Overview",
-    href: "/trust-center",
+    href: "/trust-center/trust-center-overview",
   },
   {
     label: "Security",
@@ -283,7 +283,7 @@ const trustCenterItems: FooterItem[] = [
   },
   {
     label: "Responsible Disclosure",
-    href: "/legal-procurement-responsible-disclosure",
+    href: "/trust-center/responsible-disclosure",
   },
 ];
 
@@ -1138,6 +1138,49 @@ export default function Footer({ customTitle, customDescription, hideCta }: Foot
     };
     ctaPrimaryButton = { label: "Request Security Information (Gated)", href: "/contact" };
     ctaSecondaryButton = { label: "Visit Trust Center", href: "/trust-center" };
+    ctaLink = null;
+    ctaCompactActions = true;
+  } else if (!customTitle && pathname?.startsWith("/trust-center/responsible-disclosure")) {
+    ctaTitle = <>Explore adjacent trust &amp; policy destinations</>;
+    ctaDescription = (
+      <>Return to the Trust Center Overview or review our Security and Privacy documentation.</>
+    );
+    ctaBackground = {
+      backgroundColor: "#071C33",
+      backgroundImage: "url('/trust-center-responsible-disclosure/conversion-band.webp')",
+      backgroundSize: "cover",
+      backgroundPosition: "center",
+      backgroundRepeat: "no-repeat",
+    };
+    ctaPrimaryButton = {
+      label: "Trust Center Overview",
+      href: "/trust-center/trust-center-overview",
+    };
+    ctaSecondaryButton = { label: "Explore Security", href: "/security" };
+    ctaTertiaryButton = { label: "Review Privacy", href: "/trust-center/privacy" };
+    ctaLink = null;
+    ctaCompactActions = true;
+  } else if (
+    !customTitle &&
+    (pathname === "/trust-center" || pathname?.startsWith("/trust-center/trust-center-overview"))
+  ) {
+    ctaTitle = <>Need documentation for enterprise review?</>;
+    ctaDescription = (
+      <>
+        Evaluate ZoikoAssure with context, evidence and accountable human review. Request
+        authorized materials through an approved process when available.
+      </>
+    );
+    ctaBackground = {
+      backgroundColor: "#071C33",
+      backgroundImage: "url('/trust-center-trust-center-overview/conversion-band.webp')",
+      backgroundSize: "cover",
+      backgroundPosition: "center",
+      backgroundRepeat: "no-repeat",
+    };
+    ctaPrimaryButton = { label: "Explore Security", href: "/security" };
+    ctaSecondaryButton = { label: "Read Privacy", href: "/trust-center/privacy" };
+    ctaTertiaryButton = { label: "Review Responsible AI", href: "/trust-center/responsible-ai" };
     ctaLink = null;
     ctaCompactActions = true;
   } else if (!customTitle && pathname?.startsWith("/legal-procurement-responsible-disclosure")) {
