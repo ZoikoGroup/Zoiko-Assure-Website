@@ -4,6 +4,7 @@ import "./globals.css";
 
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
+import EvidoxWidget from "@/components/evidox/EvidoxWidget";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -33,6 +34,9 @@ export default function RootLayout({
         </main>
 
         <Footer />
+
+        {/* Public assistant (Evidox): renders nothing unless NEXT_PUBLIC_EVIDOX_ENABLED=true and an API base is set. */}
+        <EvidoxWidget />
       </body>
     </html>
   );
