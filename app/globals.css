@@ -63,3 +63,6 @@ body {
   .za-rise, .za-panel-in, .za-msg-in, .za-float, .za-ring, .za-dot, .za-drift, .za-flow, .za-sheen { animation: none !important; }
   .za-sheen { color: #154a6c; background: none; }
 }
+
+/* This site's header sits at z-index 9999: the chat panel must open above it. */
+:root { --za-chat-z: 10000; }
